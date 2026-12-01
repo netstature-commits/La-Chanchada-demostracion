@@ -8,7 +8,7 @@
 <meta name="description" content="La Chanchada, el paraíso del chancho en Cochabamba. Mira el menú, pide o reserva tu mesa por WhatsApp. ¡Hoy no hay dieta!">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23057272'/%3E%3Cpath d='M14 36c0-9 8-15 19-15s16 6 16 15-6 12-16 12c-6 0-10-2-13-5l-5-1c-3-1-4-3-4-6z' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
 try{if(!sessionStorage.chanchada&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&(!location.hash||location.hash==='#inicio'))document.documentElement.classList.add('intro')}catch(e){}
@@ -115,7 +115,6 @@ nav.dn a[aria-current]{background:rgba(255,255,255,.16)}
 .card h3{font-size:1rem}.card p{font-size:.84rem;opacity:.75;flex:1}
 .pw{position:relative}.pr{position:absolute;right:10px;bottom:10px;background:var(--am);color:var(--ink);font-weight:800;font-size:.92rem;padding:3px 12px;border-radius:99px}
 .ex{font-size:.64rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--co)}
-.add{width:46px;height:46px;border-radius:50%;background:var(--t);color:#fff;font:700 1.5rem/1 var(--f);align-self:flex-end;margin-top:6px;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}.add:active{transform:scale(.85)}
 .card.pop{animation:cp .35s both}@keyframes cp{from{opacity:0;transform:scale(.9)}}
 .card.hit{animation:hit .6s}@keyframes hit{20%{transform:rotate(-4deg) scale(1.05)}40%{transform:rotate(4deg) scale(1.05)}60%{transform:rotate(-3deg)}}
 .ph{display:block;position:relative;aspect-ratio:1;background:var(--t2);overflow:hidden}
@@ -156,9 +155,7 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 .wa{position:fixed;z-index:61;right:14px;bottom:calc(78px + var(--sab));width:62px;height:62px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3));transition:transform .2s}
 .wa svg{width:100%;height:100%;fill:#fff;stroke:var(--t);stroke-width:3.5;stroke-linejoin:round}.wa .ic{fill:var(--t);stroke:none}
 .wa:active{scale:.92}@media(hover:hover){.wa:hover{rotate:-6deg;scale:1.08}}
-.cb{position:fixed;z-index:60;left:12px;right:88px;bottom:calc(78px + var(--sab));display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:0 18px;background:var(--am);color:var(--ink);border-radius:99px;font-weight:800;font-size:.92rem;box-shadow:0 8px 18px rgba(0,0,0,.3);transform:translateY(200%);transition:transform .3s cubic-bezier(.3,1.4,.5,1)}
-.cb.on{transform:none}.cb.bmp{animation:bm .3s}
-@media(min-width:860px){.cb{left:auto;right:104px;width:340px;bottom:26px}.wa{right:26px;bottom:24px;width:70px;height:70px}}
+@media(min-width:860px){.wa{right:26px;bottom:24px;width:70px;height:70px}}
 .sov{position:fixed;inset:0;z-index:90;background:rgba(2,47,48,.7);display:flex;align-items:flex-end;justify-content:center}
 .sh{background:var(--cr);color:var(--ink);width:min(520px,100%);max-height:92svh;overflow:auto;border-radius:26px 26px 0 0;padding:14px 16px calc(18px + var(--sab));animation:up .25s ease-out}
 @media(min-width:700px){.sov{align-items:center}.sh{border-radius:26px}}
@@ -166,13 +163,68 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 .sh .ph{border-radius:18px;aspect-ratio:16/10}.sh h3{font-size:1.5rem;margin:12px 0 6px}
 .x{float:right;width:44px;height:44px;font-size:1.3rem;color:var(--ink)}
 .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
-.ci{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1.5px dashed rgba(11,44,44,.25)}
-.sh label{margin-top:12px}.tl{display:flex;justify-content:space-between;font:800 1.3rem var(--f);margin:16px 0}
 .toast{position:fixed;left:50%;bottom:calc(150px + var(--sab));transform:translateX(-50%);background:var(--t3);color:#fff;border:2px solid var(--am);padding:8px 18px;border-radius:99px;z-index:100;font-weight:700;font-size:.9rem;white-space:nowrap;animation:up .25s ease-out}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
 .js .rv.on{opacity:1;transform:none}
 .js .card.rv{transition:opacity .5s,transform .5s,rotate .25s}
+.hero h1 em{animation:emp 1s .5s both}@keyframes emp{from{transform:scale(.7) rotate(-6deg);opacity:0}60%{transform:scale(1.1) rotate(2deg)}}
+.tile .i{transition:rotate .25s cubic-bezier(.3,1.6,.5,1)}@media(hover:hover){.tile:hover .i{rotate:-12deg}}
+.stack{display:block;width:110px;height:auto;margin-bottom:14px;overflow:visible}
+.stack .ly{animation:dp2 .6s both cubic-bezier(.3,1.5,.5,1);animation-delay:calc(var(--n)*.14s)}@keyframes dp2{from{transform:translateY(-46px);opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+/* ===== Mejoras de diseño (solo agregados; lo anterior sigue igual) ===== */
+:root{--fd:'Bricolage Grotesque','Montserrat',system-ui,sans-serif;--hh:62px}
+@media(min-width:860px){:root{--hh:70px}}
+h1,h2,h3,.pr{font-family:var(--fd)}
+h1{letter-spacing:-.025em;line-height:.98}
+h2{letter-spacing:-.02em;line-height:1.02}
+h3{font-size:1.12rem;letter-spacing:-.01em;line-height:1.1}
+.hero h1{font-size:clamp(2.8rem,13vw,5.8rem)}
+.hero h1 em{text-decoration:underline wavy var(--co) 3px;text-underline-offset:.13em;text-decoration-skip-ink:none}
+.lt h2{color:var(--t)}
+.lt h2:after{content:"";display:block;width:56px;height:6px;margin-top:12px;border-radius:99px;background:var(--co)}
+/* chancha: respira, tiene sombra y un aro que gira despacio */
+.mas{isolation:isolate}
+.mas:before{content:"";position:absolute;inset:-9%;border:2px dashed rgba(255,255,255,.3);border-radius:50%;z-index:-1;animation:spin 48s linear infinite}
+.mas:after{content:"";position:absolute;left:16%;right:16%;bottom:-12px;height:14px;border-radius:50%;background:rgba(2,47,48,.4);filter:blur(7px);z-index:-1;animation:shd 3.4s ease-in-out infinite}
+.mas:not(.oink):not(.no) #hp{animation:bob 3.4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(1turn)}}@keyframes bob{50%{transform:translateY(-8px)}}@keyframes shd{50%{transform:scaleX(.78);opacity:.6}}
+.bst{position:absolute;left:50%;top:50%;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:3}
+/* datos útiles */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px 0 11px;border-radius:99px;background:#fff;border:1.5px solid rgba(5,114,114,.22);color:var(--t2);font-weight:700;font-size:.84rem}
+.chip .i{width:20px;height:20px;color:var(--co)}
+/* tarjetas del menú */
+.card{border:1px solid rgba(5,114,114,.1);border-radius:24px}
+.card .bd{padding:14px 16px 16px}
+.pr{font-size:1rem;padding:4px 13px;transform:rotate(-3deg);box-shadow:0 4px 10px rgba(2,47,48,.22)}
+/* categorías del menú: se quedan visibles al bajar */
+#menu .tabs{position:sticky;top:calc(var(--hh) + var(--sat) + 1px);z-index:20;background:var(--cr);margin-top:0;padding-top:12px}
+/* hamburguesa del inicio: se arma cuando aparece */
+.bw .stack{margin-inline:auto;width:132px}
+.hs .ly{animation-play-state:paused}.hs.on .ly{animation-play-state:running}
+/* navegación */
+nav.dn a{transition:background .2s}@media(hover:hover){nav.dn a:hover{background:rgba(255,255,255,.1)}}
+.bn a{position:relative}
+.bn a[aria-current]:before{content:"";position:absolute;top:0;left:32%;right:32%;height:3px;border-radius:0 0 4px 4px;background:var(--am)}
+/* ficha del plato */
+.sov{backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.sh:before{content:"";display:block;width:44px;height:5px;border-radius:9px;background:rgba(11,44,44,.18);margin:0 auto 10px}
+@media(min-width:700px){.sh:before{display:none}}
+.sh h3{font-size:1.7rem}
+.sh .row b{font:800 1.7rem var(--fd)!important}
+/* reservas */
+#rsv{background:#fff;padding:22px;border-radius:26px;box-shadow:0 12px 28px rgba(2,47,48,.12);max-width:560px}
+.qty{display:flex;width:max-content}.two>*{min-width:0}.r2{grid-template-columns:repeat(2,minmax(0,1fr))}.r2 input{min-width:0}
+@media(max-width:400px){#rsv{padding:16px}}
+input:focus,select:focus{border-color:var(--co);outline:3px solid rgba(255,194,71,.55);outline-offset:0}
+.info{box-shadow:0 14px 30px rgba(2,47,48,.25)}
+/* pie */
+footer{padding:36px 18px 38px}
+.fa{margin:8px 0 4px}
+.fsoc{justify-content:center;margin:12px 0 20px}
+.fsoc a{width:44px;height:44px;color:#fff;border-color:rgba(255,255,255,.35)}
 </style>
 </head>
 <body>
@@ -187,6 +239,9 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></symbol>
 <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
 <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
 <symbol id="i-st" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
 </defs></svg>
 
@@ -220,16 +275,18 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
  </div>
  <div class="rib" aria-hidden="true"><div id="rib"></div></div>
  <div class="lt pad"><div class="w">
+  <div class="chips rv"><span class="chip"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Todos los días, hasta las 22:00</span><span class="chip"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg>Mesa, para llevar y a domicilio</span><span class="chip"><svg class="i" aria-hidden="true"><use href="#i-card"/></svg>Aceptamos tarjetas</span></div>
   <div class="sec-h rv"><h2>Antojos de la casa</h2><div class="arr"><button data-sc="-1" aria-label="Anterior">←</button><button data-sc="1" aria-label="Siguiente">→</button></div></div>
   <div class="car" id="car"></div>
-  <p class="note">Platos y precios de ejemplo: se reemplazan por la carta real.</p>
+  <p class="note">Somos especialistas en cerdo. Precios referenciales; pueden variar.</p>
  </div></div>
  <div class="d2 pad"><div class="w tiles">
-  <a class="tile rv" href="#menu"><svg class="i"><use href="#i-wa"/></svg><div><b>Pide por WhatsApp</b><span>Arma tu pedido en el menú</span></div></a>
+  <a class="tile rv" id="wt" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><div><b>Escríbenos por WhatsApp</b><span>Consulta el menú o haz tu pedido</span></div></a>
   <a class="tile rv" href="#reservas"><svg class="i"><use href="#i-cal"/></svg><div><b>Reserva tu mesa, que esto se llena</b><span>Te escribimos por WhatsApp</span></div></a>
   <a class="tile rv" href="#ubicacion"><svg class="i"><use href="#i-pin"/></svg><div><b>Cómo llegar al paraíso del chancho en Cocha</b><span>Abre el mapa</span></div></a>
  </div></div>
  <div class="bw pad"><div class="w">
+  <div class="rv hs"><svg class="stack" viewBox="0 0 120 90" aria-hidden="true"><g class="ly" style="--n:3"><path d="M18 36C18 10 102 10 102 36z" fill="#fff7e8"/><ellipse cx="44" cy="22" rx="3" ry="1.8" fill="#ff6b4a"/><ellipse cx="62" cy="17" rx="3" ry="1.8" fill="#ff6b4a"/><ellipse cx="80" cy="23" rx="3" ry="1.8" fill="#ff6b4a"/></g><path class="ly" style="--n:2" d="M16 38h88l-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11z" fill="#fff"/><rect class="ly" style="--n:1" x="12" y="46" width="96" height="15" rx="7.5" fill="#022f30"/><path class="ly" style="--n:0" d="M18 64h84v6a12 12 0 0 1-12 12H30a12 12 0 0 1-12-12z" fill="#fff7e8"/></svg></div>
   <h2 class="rv">Estamos en la Burger Week</h2>
   <p class="rv" style="margin:10px 0 20px">Mira nuestro menú y vota por nosotros.</p>
   <div class="cta rv"><a class="b" href="#burger">Ver más</a><a class="b p" href="https://app.burgerweekbolivia.com/members/calificacion" target="_blank" rel="noopener">Vota por nosotros</a></div>
@@ -243,7 +300,7 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 <!-- ============ MENÚ ============ -->
 <section class="view lt" id="menu" hidden><div class="w pad">
   <h1 class="rv" style="color:var(--t)">El menú</h1>
-  <p class="note rv">Menú y precios de ejemplo: se reemplazan por la carta real.</p>
+  <p class="note rv">Precios referenciales; pueden variar.</p>
   <div class="tabs rv" id="tabs" role="tablist"></div>
   <button class="b t rv" id="sur">Sorpréndeme, chancho</button>
   <div class="grid" id="grid" style="margin-top:18px"></div>
@@ -252,12 +309,12 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 <!-- ============ BURGER WEEK ============ -->
 <section class="view" id="burger" hidden>
  <div class="bw pad"><div class="w two" style="text-align:left">
-  <div><h1 class="rv">Burger Week</h1><p class="rv" style="margin:12px 0 22px;font-size:1.1rem">Estamos en la Burger Week. Mira nuestro menú y vota por nosotros.</p>
+  <div><svg class="stack" viewBox="0 0 120 90" aria-hidden="true"><g class="ly" style="--n:3"><path d="M18 36C18 10 102 10 102 36z" fill="#fff7e8"/><ellipse cx="44" cy="22" rx="3" ry="1.8" fill="#ff6b4a"/><ellipse cx="62" cy="17" rx="3" ry="1.8" fill="#ff6b4a"/><ellipse cx="80" cy="23" rx="3" ry="1.8" fill="#ff6b4a"/></g><path class="ly" style="--n:2" d="M16 38h88l-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11z" fill="#fff"/><rect class="ly" style="--n:1" x="12" y="46" width="96" height="15" rx="7.5" fill="#022f30"/><path class="ly" style="--n:0" d="M18 64h84v6a12 12 0 0 1-12 12H30a12 12 0 0 1-12-12z" fill="#fff7e8"/></svg><h1 class="rv">Burger Week</h1><p class="rv" style="margin:12px 0 22px;font-size:1.1rem">Estamos en la Burger Week. Mira nuestro menú y vota por nosotros.</p>
    <div class="cta rv" style="justify-content:flex-start"><a class="b" href="https://drive.google.com/file/d/1IK9C9oVEwvSbfWOf2NEZuUyksNhlwZkj/view?usp=sharing" target="_blank" rel="noopener">Menú Burger Week</a><a class="b p" href="https://app.burgerweekbolivia.com/members/calificacion" target="_blank" rel="noopener">Vota por nosotros</a></div></div>
   <!-- burger: nuestra hamburguesa de la Burger Week, 1:1 -->
   <div class="rv"><span class="ph" style="border-radius:26px;border:3px solid #fff"><img src="img/burger.jpg" alt="Hamburguesa de La Chanchada para la Burger Week" width="800" height="800" loading="lazy" decoding="async"></span></div>
  </div></div>
- <div class="lt pad"><div class="w"><p class="rv">[POR COMPLETAR] Nombre y descripción de la hamburguesa del concurso.</p></div></div>
+ <div class="lt pad"><div class="w two"><div class="tile rv"><svg class="i"><use href="#i-bg"/></svg><div><b>La Wayk'u</b><span>Pan brioche de papa, doble smash, doble queso, cebolla asada y salsa chanchada. Con papas chicharrón.</span></div></div><div class="tile rv"><svg class="i"><use href="#i-bg"/></svg><div><b>Doble smash con cheddar</b><span>Pan brioche de papa, doble smash, doble queso cheddar, tocino de la casa crocante y salsa chanchada.</span></div></div></div></div>
 </section>
 
 <!-- ============ RESERVAS ============ -->
@@ -281,7 +338,7 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
 <section class="view lt" id="ubicacion" hidden><div class="w pad two">
   <div class="info rv">
    <h1 style="font-size:clamp(1.8rem,7vw,2.8rem)">Cómo llegar al paraíso del chancho en Cocha</h1>
-   <p>Av. Portales, Cochabamba. [POR CONFIRMAR dirección exacta]<br>Horarios: [POR COMPLETAR]</p>
+   <p>Avenida Portales, Cochabamba.<br>Todos los días, hasta las 22:00.<br>Mesa, para llevar y a domicilio. Aceptamos tarjetas Visa, Mastercard y American Express.</p><p class="note" style="margin-top:-8px">[POR CONFIRMAR] número de calle y hora de apertura.</p>
    <a class="b p" href="https://maps.app.goo.gl/otTsd5rVuEcBpRDNA" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Abrir en Maps</a>
   </div>
   <div class="rv"><h2>Síguenos</h2>
@@ -295,7 +352,13 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
   </div>
 </div></section>
 </main>
-<footer><b>LA CHANCHADA</b>Cochabamba, Bolivia · ¡Hoy no hay dieta! · Demo web por NetStature</footer>
+<footer><b>LA CHANCHADA</b><p class="fa">Avenida Portales, Cochabamba. Todos los días, hasta las 22:00.</p>
+ <div class="soc fsoc">
+  <a href="https://www.instagram.com/lachanchada.bo" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="#i-ig"/></svg></a>
+  <a href="https://www.facebook.com/lachanchada.bo" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i"><use href="#i-fb"/></svg></a>
+  <a href="https://www.tiktok.com/@la_chanchada" target="_blank" rel="noopener" aria-label="TikTok"><svg class="i"><use href="#i-tt"/></svg></a>
+ </div>
+ Cochabamba, Bolivia · ¡Hoy no hay dieta! · Demo web por NetStature</footer>
 
 <nav class="bn" aria-label="Acceso rápido">
  <a href="#inicio"><svg class="i"><use href="#i-home"/></svg>Inicio</a>
@@ -305,7 +368,6 @@ footer b{display:block;font-size:1.05rem;color:#fff;letter-spacing:.06em}
  <a href="#ubicacion"><svg class="i"><use href="#i-pin"/></svg>Llegar</a>
 </nav>
 <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 64 64"><path d="M10 22 8 5l17 8z"/><path d="M54 22 56 5 39 13z"/><circle cx="32" cy="37" r="24"/><path class="ic" d="M20 31a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H31l-6 5v-5h-2a3 3 0 0 1-3-3z"/></svg></a>
-<button class="cb" id="cb"><span id="cbn"></span><span id="cbt"></span></button>
 <div class="sov" id="ov" hidden><div class="sh" id="sh" role="dialog" aria-modal="true"></div></div>
 
 <script>
@@ -314,10 +376,11 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],Bs=
 const WA='59175506397';
 const wa=t=>{const u=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;window.open(u,'_blank','noopener')||(location.href=u)};
 $('#wa').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hola La Chanchada, quiero hacer una consulta')}`;
+$('#wt').href=$('#wa').href;
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* logo: cabeza de chancho (hoja, oreja, ojo y gota) redibujada del original */
-const PG=`<path class="ln" pathLength="1" d="M134 264C176 272 232 240 282 260C322 278 326 346 294 388C262 432 190 432 148 396L108 390C86 388 70 374 74 352C78 332 96 326 118 322C142 318 158 304 170 292"/><path class="ln e" pathLength="1" d="M124 238C120 264 142 286 172 294"/><g class="ey"><path class="bk" d="M178 312v14"/></g><path class="dr" fill="currentColor" stroke="none" d="M178 337c-5 7-8 11-8 15a8 8 0 0 0 16 0c0-4-3-8-8-15z"/><path class="lf" fill="currentColor" stroke="none" d="M150 236C146 218 162 206 186 208C188 226 174 240 150 236Z"/><path d="M158 230 180 213" stroke="#057272" stroke-width="3"/>`;
+const PG=`<path class="ln" pathLength="1" d="M134 264C176 272 232 240 282 260C322 278 326 346 294 388C262 432 190 432 148 396L108 390C86 388 70 374 74 352C78 332 96 326 118 322C142 318 158 304 170 292"/><path class="ln e" pathLength="1" d="M134 264C139 280 154 291 172 294"/><g class="ey"><path class="bk" d="M178 312v14"/></g><path class="dr" fill="currentColor" stroke="none" d="M178 337c-5 7-8 11-8 15a8 8 0 0 0 16 0c0-4-3-8-8-15z"/><path class="lf" fill="currentColor" stroke="none" d="M150 236C146 218 162 206 186 208C188 226 174 240 150 236Z"/><path d="M158 230 180 213" stroke="#057272" stroke-width="3"/>`;
 $$('[data-pig]').forEach(s=>s.innerHTML=PG);
 $('#hp').innerHTML=PG+'<circle cx="236" cy="366" r="15" fill="#ff6b4a" opacity=".9" stroke="none"/><path d="M92 346v9" stroke-width="7"/>';
 
@@ -326,54 +389,41 @@ const PIC='<svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9.5" ry="7.5"/>
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&t.parentElement.classList.contains('ph')){const p=t.parentElement;p.classList.add('bad');p.innerHTML=PIC+'<span>'+t.getAttribute('src')+'</span>'}},true);
 const chk=()=>$$('.ph img').forEach(i=>{if(i.complete&&!i.naturalWidth)i.dispatchEvent(new Event('error'))});
 
-/* MENÚ DE EJEMPLO: reemplazar por la carta real (nombres, descripciones, precios y fotos plato-N.jpg) */
+/* MENÚ REAL (fuente: su carta en Mercat). Precio null = "consultar". Verificar precios con el restaurante. Fotos img/plato-N.jpg en este orden */
 const M=[
-['chancho','Chancho al horno','Pierna lenta con piel crocante y guarnición de la casa.',68],
-['chancho','Costillas BBQ','Costillas glaseadas con salsa de la casa.',72],
-['chancho','Chicharrón de la casa','Crocante, para compartir.',55],
-['burger','La Chanchada Burger','Hamburguesa de la casa con chancho.',45],
-['burger','Burger BBQ','Con salsa BBQ y cebolla crocante.',48],
-['burger','Burger doble','Para los de hambre grande.',58],
-['tragos','Cóctel de la casa','Nuestro trago insignia.',32],
-['tragos','Limonada de la casa','Fresca y bien helada.',18],
-['postres','Postre de la casa','Dulce final para un día sin dieta.',28],
-['postres','Brownie con helado','Caliente por fuera, cremoso por dentro.',30]];
-const CT=[['todo','Todo'],['chancho','El chancho'],['burger','Burgers'],['tragos','Tragos'],['postres','Postres']];
+['entradas','Kuchicitos','Seis razones para pelear en la mesa: tres sonsos con tocino ahumado y tres masacos de plátano maduro al panko, con queso Mizque Maduro.',40],
+['entradas','Bites','Descripción por confirmar.',69],
+['fuertes','Pork belly','La panceta crocante y tan intensa que el tocino tiene celos. Con guacamole y patacones dorados.',79],
+['fuertes','Acevichado de pork belly','Chicharrón de cerdo en leche de tigre, con tu grado de picante favorito, cebolla morada y cilantro, sobre yucas fritas y cueritos insuflados.',null],
+['fuertes','Costillas','Con papines crocantes y coleslaw de la casa. Salsa a elegir: teriyaki de maracuyá, BBQ mocochinchi o BBQ ají colorado.',94],
+['fuertes','Costillitas tamarindo picante','Costillitas con salsa de tamarindo picante.',94],
+['fuertes','Arroz frito con panceta','Arroz frito con panceta.',199],
+['fuertes','Karapecho','Descripción por confirmar.',79],
+['caldos','Fricasé','Sabor boliviano en estado puro: chancho tierno, mote y ají. Todos los días hasta agotar stock.',47],
+['caldos','Lomo Borracho','De jueves a domingo.',69],
+['postres','La chancha','Brownie semi amargo, crumble de cacao, helado de chirimoya de la casa con trozos de tocino ahumado y salsa de caramelo salado.',35]];
+const CT=[['todo','Todo'],['entradas','Entradas'],['fuertes','Platos fuertes'],['caldos','Caldos'],['postres','Postres']],CL={entradas:'Entrada',fuertes:'Plato fuerte',caldos:'Caldo',postres:'Postre'};
 const pic=(i,a)=>`<span class="ph"><img src="img/plato-${i+1}.jpg" alt="${a}" width="400" height="400" loading="lazy" decoding="async"></span>`;
-const card=(i,m)=>`<div class="card rv" role="button" tabindex="0" data-i="${i}" data-k="${m[0]}"><div class="pw">${pic(i,m[1])}<b class="pr">${Bs(m[3])}</b></div><div class="bd"><span class="ex">Ejemplo</span><h3>${m[1]}</h3><p>${m[2]}</p><button class="add" data-add="${i}" aria-label="Añadir ${m[1]}">+</button></div></div>`;
+const card=(i,m)=>`<div class="card rv" role="button" tabindex="0" data-i="${i}" data-k="${m[0]}"><div class="pw">${pic(i,m[1])}<b class="pr">${m[3]==null?'Consultar':Bs(m[3])}</b></div><div class="bd"><span class="ex">${CL[m[0]]}</span><h3>${m[1]}</h3><p>${m[2]}</p></div></div>`;
 $('#tabs').innerHTML=CT.map(([k,t],i)=>`<button class="tab${i?'':' on'}" role="tab" data-k="${k}">${t}</button>`).join('');
 $('#grid').innerHTML=M.map((m,i)=>card(i,m)).join('');
-$('#car').innerHTML=[0,1,3,4,2,8].map(i=>card(i,M[i])).join('');
+$('#car').innerHTML=[2,4,0,3,10,8].map(i=>card(i,M[i])).join('');
 $('#rib').innerHTML=('<span>¡Hoy no hay dieta!<svg class="i"><use href="#i-sn"/></svg>Paraíso del chancho<svg class="i"><use href="#i-sn"/></svg>Cochabamba<svg class="i"><use href="#i-sn"/></svg></span>').repeat(8);
 
-/* carrito */
-const cart=new Map(),tot=()=>[...cart].reduce((s,[i,q])=>s+M[i][3]*q,0),cnt=()=>[...cart.values()].reduce((a,b)=>a+b,0);
+/* utilidades */
 const bump=e=>{e.classList.remove('bmp');void e.offsetWidth;e.classList.add('bmp')};
-function upd(){const n=cnt();$('#cbn').textContent=n+(n===1?' producto':' productos');$('#cbt').textContent=Bs(tot())+' · Ver pedido';$('#cb').classList.toggle('on',n>0);if(n)bump($('#cb'))}
 function toast(t){const e=document.createElement('div');e.className='toast';e.setAttribute('role','status');e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),1500)}
-function add(i,q=1){cart.set(i,(cart.get(i)||0)+q);upd();toast('Añadido: '+M[i][1])}
-const S=$('#sh'),OV=$('#ov');let st={i:0,q:1};
+const S=$('#sh'),OV=$('#ov');let st={i:0};
 const open=()=>{OV.hidden=false;document.body.style.overflow='hidden'},close=()=>{OV.hidden=true;document.body.style.overflow=''};
-function rItem(){const m=M[st.i];S.innerHTML=`<button class="x" data-x aria-label="Cerrar">✕</button>${pic(st.i,m[1])}<h3>${m[1]}</h3><p>${m[2]}</p><p class="ex" style="margin-top:6px">Plato y precio de ejemplo</p><div class="row"><span class="qty"><button data-m aria-label="Menos">−</button><b>${st.q}</b><button data-p aria-label="Más">+</button></span><button class="b p" data-a>Agregar · ${Bs(m[3]*st.q)}</button></div>`;chk()}
-function rCart(){const v=[$('#cn')?.value||'',$('#ca')?.value||''];
- S.innerHTML=`<button class="x" data-x aria-label="Cerrar">✕</button><h3>Tu pedido</h3>`+(cart.size?[...cart].map(([i,q])=>`<div class="ci"><span><b>${M[i][1]}</b><br><small>${Bs(M[i][3]*q)}</small></span><span class="qty"><button data-c="${i}" data-d="-1" aria-label="Menos">−</button><b>${q}</b><button data-c="${i}" data-d="1" aria-label="Más">+</button></span></div>`).join('')+`<label>Tu nombre<input id="cn" placeholder="Ej. Carlos"></label><label>Mesa o dirección (opcional)<input id="ca" placeholder="Ej. Mesa 4"></label><div class="tl"><span>Total</span><span>${Bs(tot())}</span></div><button class="b p" data-s style="width:100%">Enviar pedido por WhatsApp</button>`:'<p style="margin-top:10px">Todavía no agregaste nada.</p>');
- if(cart.size){$('#cn').value=v[0];$('#ca').value=v[1]}}
-const pick=i=>{st={i,q:1};rItem();open()};
+function rItem(){const m=M[st.i];S.innerHTML=`<button class="x" data-x aria-label="Cerrar">✕</button>${pic(st.i,m[1])}<h3>${m[1]}</h3><p>${m[2]}</p><p class="ex" style="margin-top:6px">${CL[m[0]]}</p><div class="row"><b style="font:800 1.4rem var(--f)">${m[3]==null?'Precio por confirmar':Bs(m[3])}</b><button class="b p" data-ask>Consultar por WhatsApp</button></div>`;chk()}
+const pick=i=>{st={i};rItem();open()};
 document.addEventListener('click',e=>{const g=s=>e.target.closest(s);let t;
- if(t=g('[data-add]')){e.stopPropagation();add(+t.dataset.add);t.textContent='✓';setTimeout(()=>t.textContent='+',800);return}
  if(t=g('.card')){pick(+t.dataset.i);return}
  if(t=g('.tab')){$$('.tab').forEach(b=>b.classList.toggle('on',b===t));$$('#grid .card').forEach(c=>{const s=t.dataset.k==='todo'||c.dataset.k===t.dataset.k;c.hidden=!s;if(s){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}});return}
  if(g('#sur')){const i=Math.floor(Math.random()*M.length);$$('.tab')[0].click();const c=$$('#grid .card')[i];c.scrollIntoView({block:'center',behavior:'smooth'});c.classList.remove('hit');void c.offsetWidth;c.classList.add('hit');setTimeout(()=>pick(i),800);return}
  if(t=g('[data-sc]')){$('#car').scrollBy({left:270*t.dataset.sc,behavior:'smooth'});return}
- if(g('#cb')){rCart();open();return}
  if(g('[data-x]')||e.target===OV){close();return}
- if(g('[data-m]')){st.q=Math.max(1,st.q-1);rItem();return}
- if(g('[data-p]')){st.q=Math.min(20,st.q+1);rItem();return}
- if(g('[data-a]')){add(st.i,st.q);close();return}
- if(t=g('[data-c]')){const i=+t.dataset.c,q=(cart.get(i)||0)+ +t.dataset.d;q<1?cart.delete(i):cart.set(i,q);upd();rCart();return}
- if(g('[data-s]')){const L=[...cart].map(([i,q])=>`• ${q} x ${M[i][1]} (${Bs(M[i][3]*q)})`).join('\n'),n=$('#cn').value.trim(),a=$('#ca').value.trim();
-  /* punto de integración: aquí iría el envío real a un sistema de pedidos */
-  wa(`Hola La Chanchada, quiero hacer un pedido:\n${L}\nTotal: ${Bs(tot())}`+(n?`\nNombre: ${n}`:'')+(a?`\nMesa/dirección: ${a}`:''))}
+ if(g('[data-ask]')){wa('Hola La Chanchada, quiero consultar por: '+M[st.i][1]);return}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button]')){e.preventDefault();e.target.click()}});
 
@@ -416,6 +466,14 @@ addEventListener('hashchange',route);route();
  it.classList.add('go');document.body.style.overflow='hidden';let done=0;
  const end=()=>{if(done)return;done=1;try{sessionStorage.chanchada=1}catch(e){}it.style.opacity=0;document.body.style.overflow='';setTimeout(()=>it.remove(),380)};
  setTimeout(end,2700);it.addEventListener('click',end);$('#skip').onclick=end})();
+</script>
+<script>
+/* extra: chispas de colores al tocar a la chancha */
+try{const m=document.getElementById('mas');if(m&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ m.addEventListener('click',e=>{if(e.target.closest('.stk'))return;const C=['#ffc247','#ff6b4a','#fff7e8'];
+  for(let k=0;k<10;k++){const s=document.createElement('i');s.className='bst';s.style.background=C[k%3];m.append(s);
+   const a=k/10*Math.PI*2+Math.random()*.4,d=70+Math.random()*50;
+   s.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d}px)) scale(.2)`,opacity:0}],{duration:650+Math.random()*250,easing:'cubic-bezier(.2,.8,.3,1)'}).onfinish=()=>s.remove()}})}}catch(e){}
 </script>
 </body>
 </html>
